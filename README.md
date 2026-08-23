@@ -25,6 +25,7 @@
 [17. 가비지 컬렉션과 메모리 누수](https://github.com/bohodays/TIL/blob/master/JavaScript/17_%EA%B0%80%EB%B9%84%EC%A7%80_%EC%BB%AC%EB%A0%89%EC%85%98%EA%B3%BC_%EB%A9%94%EB%AA%A8%EB%A6%AC_%EB%88%84%EC%88%98.md)<br>
 [18. Proxy와 Reflect](https://github.com/bohodays/TIL/blob/master/JavaScript/18_Proxy%EC%99%80_Reflect.md)<br>
 [19. 이터레이터와 제너레이터](https://github.com/bohodays/TIL/blob/master/JavaScript/19_%EC%9D%B4%ED%84%B0%EB%A0%88%EC%9D%B4%ED%84%B0%EC%99%80_%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%ED%84%B0.md)<br>
+[20. V8 엔진의 Hidden Class와 Inline Caching](https://github.com/bohodays/TIL/blob/master/JavaScript/20_V8_%EC%97%94%EC%A7%84%EC%9D%98_Hidden_Class%EC%99%80_Inline_Caching.md)<br>
 
 <br>
 <br>
@@ -61,6 +62,7 @@
 [08. React Fiber 아키텍처 (재조정 알고리즘)](<https://github.com/bohodays/TIL/blob/master/React/08_React_Fiber_%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98_%EC%9E%AC%EC%A1%B0%EC%A0%95_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98.md>)<br>
 [09. React Compiler (자동 메모이제이션)](<https://github.com/bohodays/TIL/blob/master/React/09_React_Compiler_%EC%9E%90%EB%8F%99_%EB%A9%94%EB%AA%A8%EC%9D%B4%EC%A0%9C%EC%9D%B4%EC%85%98.md>)<br>
 [10. Suspense의 동작 원리와 스트리밍 SSR](https://github.com/bohodays/TIL/blob/master/React/10_Suspense%EC%9D%98_%EB%8F%99%EC%9E%91_%EC%9B%90%EB%A6%AC%EC%99%80_%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D_SSR.md)<br>
+[11. Server Actions로 다루는 폼과 뮤테이션 (useActionState, useOptimistic)](<https://github.com/bohodays/TIL/blob/master/React/11_Server_Actions%EB%A1%9C_%EB%8B%A4%EB%A3%A8%EB%8A%94_%ED%8F%BC%EA%B3%BC_%EB%AE%A4%ED%85%8C%EC%9D%B4%EC%85%98.md>)<br>
 
 <br>
 <br>
