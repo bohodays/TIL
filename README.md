@@ -96,3 +96,4 @@
 [01. 유용한 플러그인](https://github.com/bohodays/TIL/blob/master/ClaudeCode/01_%EC%9C%A0%EC%9A%A9%ED%95%9C_%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8.md)<br>
 [02. 컨텍스트 엔지니어링](https://github.com/bohodays/TIL/blob/master/ClaudeCode/02_%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8_%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81.md)<br>
 [03. /init 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/03_init_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
+[04. Claude Code의 기록 (Log)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/04_Claude_Code%EC%9D%98_%EA%B8%B0%EB%A1%9D(Log).md>)<br>
