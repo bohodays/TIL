@@ -103,3 +103,4 @@
 [08. /rewind 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/08_rewind_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
 [09. /output-style 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/09_output-style_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
 [10. Bash 명령어 실행 (!)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/10_bash_%EB%AA%85%EB%A0%B9%EC%96%B4_%EC%8B%A4%ED%96%89(!).md>)<br>
+[11. 디버깅 옵션 (--verbose, --debug, --debug-file)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/11_%EB%94%94%EB%B2%84%EA%B9%85_%EC%98%B5%EC%85%98.md>)<br>
