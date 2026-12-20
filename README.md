@@ -99,3 +99,4 @@
 [04. Claude Code의 기록 (Log)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/04_Claude_Code%EC%9D%98_%EA%B8%B0%EB%A1%9D(Log).md>)<br>
 [05. AGENTS.md 지원과 prompt-audit](https://github.com/bohodays/TIL/blob/master/ClaudeCode/05_AGENTS.md_%EC%A7%80%EC%9B%90%EA%B3%BC_prompt-audit.md)<br>
 [06. 컨텍스트 관리 명령어 (/context, /clear, /compact)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/06_%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8_%EA%B4%80%EB%A6%AC_%EB%AA%85%EB%A0%B9%EC%96%B4.md>)<br>
+[07. 모델과 비용 명령어 (/model, /cost)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/07_%EB%AA%A8%EB%8D%B8%EA%B3%BC_%EB%B9%84%EC%9A%A9_%EB%AA%85%EB%A0%B9%EC%96%B4.md>)<br>
