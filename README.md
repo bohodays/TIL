@@ -102,3 +102,4 @@
 [07. 모델과 비용 명령어 (/model, /cost)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/07_%EB%AA%A8%EB%8D%B8%EA%B3%BC_%EB%B9%84%EC%9A%A9_%EB%AA%85%EB%A0%B9%EC%96%B4.md>)<br>
 [08. /rewind 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/08_rewind_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
 [09. /output-style 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/09_output-style_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
+[10. Bash 명령어 실행 (!)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/10_bash_%EB%AA%85%EB%A0%B9%EC%96%B4_%EC%8B%A4%ED%96%89(!).md>)<br>
