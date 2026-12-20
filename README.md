@@ -101,3 +101,4 @@
 [06. 컨텍스트 관리 명령어 (/context, /clear, /compact)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/06_%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8_%EA%B4%80%EB%A6%AC_%EB%AA%85%EB%A0%B9%EC%96%B4.md>)<br>
 [07. 모델과 비용 명령어 (/model, /cost)](<https://github.com/bohodays/TIL/blob/master/ClaudeCode/07_%EB%AA%A8%EB%8D%B8%EA%B3%BC_%EB%B9%84%EC%9A%A9_%EB%AA%85%EB%A0%B9%EC%96%B4.md>)<br>
 [08. /rewind 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/08_rewind_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
+[09. /output-style 명령어](https://github.com/bohodays/TIL/blob/master/ClaudeCode/09_output-style_%EB%AA%85%EB%A0%B9%EC%96%B4.md)<br>
