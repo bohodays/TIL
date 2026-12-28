@@ -111,3 +111,4 @@
 [16. Skills](https://github.com/bohodays/TIL/blob/master/ClaudeCode/16_skills.md)<br>
 [17. /skill-doctor](https://github.com/bohodays/TIL/blob/master/ClaudeCode/17_skill-doctor.md)<br>
 [18. /mcp](https://github.com/bohodays/TIL/blob/master/ClaudeCode/18_mcp.md)<br>
+[19. MCP vs. Skill](https://github.com/bohodays/TIL/blob/master/ClaudeCode/19_MCP_vs_Skill.md)<br>
