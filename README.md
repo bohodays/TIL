@@ -108,3 +108,4 @@
 [13. /permissions](https://github.com/bohodays/TIL/blob/master/ClaudeCode/13_permissions.md)<br>
 [14. Auto Mode](https://github.com/bohodays/TIL/blob/master/ClaudeCode/14_Auto_Mode.md)<br>
 [15. /memory](https://github.com/bohodays/TIL/blob/master/ClaudeCode/15_memory.md)<br>
+[16. Skills](https://github.com/bohodays/TIL/blob/master/ClaudeCode/16_skills.md)<br>
