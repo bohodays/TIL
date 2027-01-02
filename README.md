@@ -64,6 +64,7 @@
 [09. React Compiler (자동 메모이제이션)](<https://github.com/bohodays/TIL/blob/master/React/09_React_Compiler_%EC%9E%90%EB%8F%99_%EB%A9%94%EB%AA%A8%EC%9D%B4%EC%A0%9C%EC%9D%B4%EC%85%98.md>)<br>
 [10. Suspense의 동작 원리와 스트리밍 SSR](https://github.com/bohodays/TIL/blob/master/React/10_Suspense%EC%9D%98_%EB%8F%99%EC%9E%91_%EC%9B%90%EB%A6%AC%EC%99%80_%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D_SSR.md)<br>
 [11. Server Actions로 다루는 폼과 뮤테이션 (useActionState, useOptimistic)](<https://github.com/bohodays/TIL/blob/master/React/11_Server_Actions%EB%A1%9C_%EB%8B%A4%EB%A3%A8%EB%8A%94_%ED%8F%BC%EA%B3%BC_%EB%AE%A4%ED%85%8C%EC%9D%B4%EC%85%98.md>)<br>
+[12. useSyncExternalStore와 Tearing](https://github.com/bohodays/TIL/blob/master/React/12_useSyncExternalStore%EC%99%80_Tearing.md)<br>
 
 <br>
 <br>
@@ -124,3 +125,4 @@
 [29. /goal](https://github.com/bohodays/TIL/blob/master/ClaudeCode/29_goal.md)<br>
 [30. Ollama](https://github.com/bohodays/TIL/blob/master/ClaudeCode/30_Ollama.md)<br>
 [31. Channels](https://github.com/bohodays/TIL/blob/master/ClaudeCode/31_Channels.md)<br>
+[32. Prompt Injection](https://github.com/bohodays/TIL/blob/master/ClaudeCode/32_Prompt_Injection.md)<br>
