@@ -120,3 +120,5 @@
 [25. Plugin](https://github.com/bohodays/TIL/blob/master/ClaudeCode/25_Plugin.md)<br>
 [26. /simplify](https://github.com/bohodays/TIL/blob/master/ClaudeCode/26_simplify.md)<br>
 [27. /batch](https://github.com/bohodays/TIL/blob/master/ClaudeCode/27_batch.md)<br>
+[28. Ralph Wiggum 플러그인 (/ralph-loop)](https://github.com/bohodays/TIL/blob/master/ClaudeCode/28_Ralph_Loop.md)<br>
+[29. /goal](https://github.com/bohodays/TIL/blob/master/ClaudeCode/29_goal.md)<br>
