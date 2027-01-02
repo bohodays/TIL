@@ -119,3 +119,4 @@
 [24. Agent Teams](https://github.com/bohodays/TIL/blob/master/ClaudeCode/24_Agent_Teams.md)<br>
 [25. Plugin](https://github.com/bohodays/TIL/blob/master/ClaudeCode/25_Plugin.md)<br>
 [26. /simplify](https://github.com/bohodays/TIL/blob/master/ClaudeCode/26_simplify.md)<br>
+[27. /batch](https://github.com/bohodays/TIL/blob/master/ClaudeCode/27_batch.md)<br>
